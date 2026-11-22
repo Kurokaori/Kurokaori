@@ -133,7 +133,7 @@ $\color{#6B797A}{\textsf{credits to who made the banner}}$
 
 <br>
 
-<img width="461" height="49" alt="Pony Town Fashion achievement" src="https://github.com/user-attachments/assets/749ac6b9-cc68-4772-b237-ea63606e3943" />
+<img width="500" height="49" alt="pt-everypony (ᥱ᥎ᥱrᥡ⍴᥆ᥒᥡ) and 3 more pages - Personal - Microsoft​ Edge 29_08_1405 07_19_47 ب ظ (3)" src="https://github.com/user-attachments/assets/ce5d98d8-b7c1-4c49-9b76-8d28ff6f227c" />
 
 <br>
 
