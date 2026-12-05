@@ -2,7 +2,7 @@
 <div align="center">
 
 <!-- HEADER BANNER -->
-<img width="637" height="99" alt="header banner" src="https://github.com/user-attachments/assets/b04b2312-f887-4042-975d-a1e2ab166ed7" />
+<img width="637" height="250" alt="cutiora-filters-fuchsia-static-20261205-152811 png" src="https://github.com/user-attachments/assets/737509b0-9f26-4f1b-a856-dbb04974faa4" />
 
 <br>
 
@@ -12,12 +12,13 @@
 <br>
 
 <!-- MAIN BANNER -->
-<img width="637" alt="main banner" src="https://github.com/user-attachments/assets/818f8315-4537-4245-804e-2aa09eaa55b7" />
+<img width="637" height="209" alt="cutiora-filters-fuchsia-static-20261205-152726" src="https://github.com/user-attachments/assets/43c5bf76-29b9-48b0-b2c8-cc7d274412a4" />
+
 
 <br>
 
 <!-- TETO -->
-<img width="700" height="99" alt="footer banner" src="https://github.com/user-attachments/assets/1b957b8b-9910-4fa8-99be-3b30131b2f32" />
+<img width="637" height="100" alt="cutiora-filters-fuchsia-static-20261205-152746 png" src="https://github.com/user-attachments/assets/db154144-5a76-486a-9835-5cfd8e80a5e8" />
 
 <br>
 
